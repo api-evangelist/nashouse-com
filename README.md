@@ -1,4 +1,4 @@
-# Nas House Articles
+# Nas House
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,139 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Nas House Articles is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://nashouse.com/
+Nas House is a hospitality and community destination in Al Barsha, Dubai, offering private villa accommodation, coworking spaces, event venues, corporate retreats, and membership programs. Guests can stay in villas with pools, book day passes for coworking, or host private events and retreats in garden or villa spaces. The site provides detailed information on pricing, amenities, booking policies, and community activities, and serves as a hub for visitors and members to explore stays, events, and coworking options.
+
+**Areas:** Villas · Events · Retreats · Coworking · Membership · Weddings · Corporate Retreats
+
+## Nas House on APIs.io
+
+Everything profiled for Nas House is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nashouse-com/](https://apis.io/providers/nashouse-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Nas House Articles API](https://apis.io/apis/nashouse-com/nashouse-com-articles-api/) — Published articles.
+- [Nas House Prices API](https://apis.io/apis/nashouse-com/nashouse-com-prices-api/) — Published Nas House prices.
+- [Nas House Taxonomy API](https://apis.io/apis/nashouse-com/nashouse-com-taxonomy-api/) — Topics and tags.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Nas House Agentic Access](https://apis.io/agentic-access/nashouse-com/nashouse-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Article](https://apis.io/schemas/nashouse-com/nashouse-com-article/)
+- [ArticleSummary](https://apis.io/schemas/nashouse-com/nashouse-com-article-summary/)
+- [Pagination](https://apis.io/schemas/nashouse-com/nashouse-com-pagination/)
+- [Price](https://apis.io/schemas/nashouse-com/nashouse-com-price/)
+- [Tag](https://apis.io/schemas/nashouse-com/nashouse-com-tag/)
+- [Topic](https://apis.io/schemas/nashouse-com/nashouse-com-topic/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nashouse Com Context](https://apis.io/jsonld/nashouse-com/nashouse-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Nas House API Rules](https://apis.io/rules/nashouse-com/nashouse-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Nas House Domain Security](https://apis.io/security/nashouse-com/nashouse-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Nas House Plans Pricing](https://apis.io/plans/nashouse-com/nashouse-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://nashouse.com/)
+- [Documentation](https://www.nashouse.com/)
+- [API reference](https://agents.nashouse.com/openapi.json)
+- [Pricing](https://agents.nashouse.com/pricing/)
+- [Privacy policy](https://agents.nashouse.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 47.0** — developing · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 68.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 25.6 |
+| Access clarity | 40.0 |
+
+**Agent readiness 46.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | full |
+
+**Regulatory alignment 9.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nashouse-com/](https://apis.io/providers/nashouse-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Nas House: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/nashouse-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
